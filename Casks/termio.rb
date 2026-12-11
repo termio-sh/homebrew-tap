@@ -1,6 +1,6 @@
 cask "termio" do
-  version "0.83.0"
-  sha256 "14fd1b31b5762002e536e57154b32c808e11f7b9d5a4c9ff5f02ba88c87fe77d"
+  version "0.83.1"
+  sha256 "429d4df340c2507249911e49339a613e8496b3e56ff19b2983fd7c9748bd8b71"
 
   url "https://downloads.termio.sh/v#{version}/termio.dmg"
   name "termio"
